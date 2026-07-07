@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#5eead4">
+    <title>JAIMAPHT AI</title>
+
+    <link rel="icon" href="{{ url_for('static', filename='logo.jpg') }}" type="image/jpeg">
+    <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-mark" aria-label="Logo de JAIMAPHT AI">
+                    {% if custom_logo %}
+                        <img src="{{ custom_logo }}" alt="Logo de JAIMAPHT AI">
+                    {% else %}
+                        <span>JA</span>
+                    {% endif %}
+                </div>
+                <div>
+                    <h1>JAIMAPHT</h1>
+                    <p>Asistente personal</p>
+                </div>
+            </div>
+
+            <button id="nuevoChat" class="new-chat">+ Nueva conversaci&oacute;n</button>
+
+            <section class="side-section">
+                <span class="side-label">Modo actual</span>
+                <div class="mode-card">
+                    <strong>Compa&ntilde;era de ideas</strong>
+                    <p>Respuestas claras para estudiar, crear, programar y organizarte.</p>
+                </div>
+            </section>
+
+            <section class="side-section">
+                <span class="side-label">Capacidades</span>
+                <ul class="feature-list">
+                    <li>Explica temas paso a paso</li>
+                    <li>Ayuda con c&oacute;digo y errores</li>
+                    <li>Genera ideas y planes</li>
+                    <li>Resume y ordena informaci&oacute;n</li>
+                </ul>
+            </section>
+        </aside>
+
+        <main class="workspace">
+            <header class="topbar">
+                <div>
+                    <span class="status">En l&iacute;nea</span>
+                    <h2>JAIMAPHT AI</h2>
+                </div>
+                <p>Tu propia versi&oacute;n de asistente inteligente.</p>
+            </header>
+
+            <section id="chat" class="chat">
+                <div class="welcome">
+                    <div class="welcome-mark" aria-label="Logo de JAIMAPHT AI">
+                        {% if custom_logo %}
+                            <img src="{{ custom_logo }}" alt="Logo de JAIMAPHT AI">
+                        {% else %}
+                            <span>JA</span>
+                        {% endif %}
+                    </div>
+                    <h2>&iquest;En qu&eacute; trabajamos hoy?</h2>
+                    <p>Preg&uacute;ntame algo, p&iacute;deme una idea o dime qu&eacute; quieres construir.</p>
+
+                    <div class="suggestions">
+                        <button class="suggestion" data-prompt="Ayudame a organizar mis ideas y crear un plan claro.">
+                            Organizar ideas
+                        </button>
+                        <button class="suggestion" data-prompt="Explicame este tema paso a paso como si estuviera aprendiendo.">
+                            Modo estudio
+                        </button>
+                        <button class="suggestion" data-prompt="Ayudame con codigo y revisa que debo verificar si algo no funciona.">
+                            Modo codigo
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="composer">
+                <div class="input-wrap">
+                    <input
+                        id="pregunta"
+                        type="text"
+                        placeholder="Escribe tu mensaje aqui..."
+                        autocomplete="off">
+                    <button id="enviar" aria-label="Enviar mensaje">Enviar</button>
+                </div>
+                <small>JAIMAPHT AI puede equivocarse mientras seguimos construy&eacute;ndola.</small>
+            </footer>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

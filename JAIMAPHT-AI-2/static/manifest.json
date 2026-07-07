@@ -1,0 +1,17 @@
+{
+    "name": "JAIMAPHT AI",
+    "short_name": "JAIMAPHT",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0b0d12",
+    "theme_color": "#5eead4",
+    "description": "Asistente inteligente personal.",
+    "icons": [
+        {
+            "src": "/static/logo.jpg",
+            "sizes": "512x512",
+            "type": "image/jpeg",
+            "purpose": "any maskable"
+        }
+    ]
+}

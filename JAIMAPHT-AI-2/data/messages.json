@@ -1,0 +1,154 @@
+[
+  {
+    "conversation_id": "clean-test",
+    "user_id": "clean-user",
+    "user_name": "",
+    "role": "usuario",
+    "text": "Me llamo Stephanie",
+    "created_at": "2026-07-06 17:43:21"
+  },
+  {
+    "conversation_id": "clean-test",
+    "user_id": "clean-user",
+    "user_name": "",
+    "role": "ia",
+    "text": "Mucho gusto, Stephanie. Te puedo llamar asi. ¿Que quieres hacer hoy?",
+    "created_at": "2026-07-06 17:43:24"
+  },
+  {
+    "conversation_id": "clean-test",
+    "user_id": "clean-user",
+    "user_name": "",
+    "role": "usuario",
+    "text": "hola",
+    "created_at": "2026-07-06 17:43:24"
+  },
+  {
+    "conversation_id": "clean-test",
+    "user_id": "clean-user",
+    "user_name": "",
+    "role": "ia",
+    "text": "Hola. Estoy lista para ayudarte.\n\nRecuerdo un poco de lo que venias trabajando: conversacion general.\n\nDime que tienes en mente y lo vemos paso a paso.",
+    "created_at": "2026-07-06 17:43:25"
+  },
+  {
+    "conversation_id": "clean-test",
+    "user_id": "clean-user",
+    "user_name": "",
+    "role": "usuario",
+    "text": "no se",
+    "created_at": "2026-07-06 17:43:25"
+  },
+  {
+    "conversation_id": "clean-test",
+    "user_id": "clean-user",
+    "user_name": "",
+    "role": "ia",
+    "text": "Podemos organizarlo sin correr: no se.\n\nYo empezaria por separar lo urgente de lo bonito. Primero hacemos que funcione, despues que se vea mejor, y al final preparamos como explicarlo.\n\nDime que quieres terminar primero y te doy el siguiente paso.",
+    "created_at": "2026-07-06 17:43:26"
+  },
+  {
+    "conversation_id": "soft-test",
+    "user_id": "soft-user",
+    "user_name": "",
+    "role": "usuario",
+    "text": "no se",
+    "created_at": "2026-07-06 17:44:33"
+  },
+  {
+    "conversation_id": "soft-test",
+    "user_id": "soft-user",
+    "user_name": "",
+    "role": "ia",
+    "text": "Esta bien. No tienes que explicarlo perfecto. Cuéntame solo un poco de lo que pasa y voy contigo.",
+    "created_at": "2026-07-06 17:44:34"
+  },
+  {
+    "conversation_id": "2c0130a6-253e-4984-b3db-830ac8d1c7bb",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "usuario",
+    "text": "Explicame este tema paso a paso como si estuviera aprendiendo.",
+    "created_at": "2026-07-06 17:44:57"
+  },
+  {
+    "conversation_id": "2c0130a6-253e-4984-b3db-830ac8d1c7bb",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "ia",
+    "text": "Claro. Lo veo asi: este tema paso a paso como si estuviera aprendiendo.\n\nPrimero conviene entender la idea principal, luego ver un ejemplo sencillo y despues sacar una conclusion corta.\n\nSi quieres, mandame el texto o el tema completo y te lo explico en palabras mas simples.",
+    "created_at": "2026-07-06 17:44:58"
+  },
+  {
+    "conversation_id": "e0158886-19b4-40da-902a-5de4c34e9bb0",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "usuario",
+    "text": "Ayudame a organizar mis ideas y crear un plan claro.",
+    "created_at": "2026-07-06 17:45:08"
+  },
+  {
+    "conversation_id": "e0158886-19b4-40da-902a-5de4c34e9bb0",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "ia",
+    "text": "Podemos organizarlo sin correr: Ayudame a organizar mis ideas y crear un plan claro..\n\nYo empezaria por separar lo urgente de lo bonito. Primero hacemos que funcione, despues que se vea mejor, y al final preparamos como explicarlo.\n\nDime que quieres terminar primero y te doy el siguiente paso.",
+    "created_at": "2026-07-06 17:45:09"
+  },
+  {
+    "conversation_id": "650a6b44-ad12-43dc-9b39-039adc13dff4",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "usuario",
+    "text": "Ayudame con codigo y revisa que debo verificar si algo no funciona.",
+    "created_at": "2026-07-06 17:45:14"
+  },
+  {
+    "conversation_id": "screenshot-fix",
+    "user_id": "screen-user",
+    "user_name": "",
+    "role": "usuario",
+    "text": "ayudame con codigo",
+    "created_at": "2026-07-06 17:46:37"
+  },
+  {
+    "conversation_id": "screenshot-fix",
+    "user_id": "screen-user",
+    "user_name": "",
+    "role": "ia",
+    "text": "Dale, revisemoslo con calma.\n\nLo primero es ubicar donde falla: si no abre, puede ser servidor; si abre pero no responde, puede ser JavaScript o la ruta del backend; si se ve raro, suele ser CSS.\n\nMandame el error o dime que parte no funciona y lo vamos reduciendo.",
+    "created_at": "2026-07-06 17:46:39"
+  },
+  {
+    "conversation_id": "7c99b51d-6d9c-48e1-90ab-8f0e61968ae7",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "usuario",
+    "text": "Ayudame con codigo y revisa que debo verificar si algo no funciona.",
+    "created_at": "2026-07-06 17:47:06"
+  },
+  {
+    "conversation_id": "7c99b51d-6d9c-48e1-90ab-8f0e61968ae7",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "ia",
+    "text": "Dale, revisemoslo con calma.\n\nLo primero es ubicar donde falla: si no abre, puede ser servidor; si abre pero no responde, puede ser JavaScript o la ruta del backend; si se ve raro, suele ser CSS.\n\nMandame el error o dime que parte no funciona y lo vamos reduciendo.",
+    "created_at": "2026-07-06 17:47:07"
+  },
+  {
+    "conversation_id": "65199b58-825a-4712-bdeb-bebf5d68c470",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "usuario",
+    "text": "cómo hago un link para subirte?",
+    "created_at": "2026-07-06 18:18:06"
+  },
+  {
+    "conversation_id": "65199b58-825a-4712-bdeb-bebf5d68c470",
+    "user_id": "8d56b584-1c20-4aa0-81c6-d15ddd26736e",
+    "user_name": "a mí dime stephanie",
+    "role": "ia",
+    "text": "Podemos organizarlo sin correr: cómo hago un link para subirte?.\n\nYo empezaria por separar lo urgente de lo bonito. Primero hacemos que funcione, despues que se vea mejor, y al final preparamos como explicarlo.\n\nDime que quieres terminar primero y te doy el siguiente paso.",
+    "created_at": "2026-07-06 18:18:09"
+  }
+]

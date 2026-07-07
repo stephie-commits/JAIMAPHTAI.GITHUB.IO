@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#5eead4">
+    <title>Panel privado - JAIMAPHT AI</title>
+
+    <link rel="icon" href="{{ url_for('static', filename='logo.jpg') }}" type="image/jpeg">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <main class="admin-page">
+        <header class="admin-header">
+            <div class="brand">
+                <div class="brand-mark" aria-label="Logo de JAIMAPHT AI">
+                    {% if custom_logo %}
+                        <img src="{{ custom_logo }}" alt="Logo de JAIMAPHT AI">
+                    {% else %}
+                        <span>JA</span>
+                    {% endif %}
+                </div>
+                <div>
+                    <h1>Panel privado</h1>
+                    <p>Control interno de JAIMAPHT AI</p>
+                </div>
+            </div>
+
+            <form method="post" action="{{ url_for('admin_logout') }}">
+                <button class="ghost-button" type="submit">Cerrar sesion</button>
+            </form>
+        </header>
+
+        <section class="admin-grid">
+            <article class="admin-card">
+                <span class="side-label">Estado</span>
+                <strong>En linea</strong>
+                <p>El chat publico esta disponible para usuarios.</p>
+            </article>
+
+            <article class="admin-card">
+                <span class="side-label">IA real</span>
+                <strong>{{ "Conectada" if ai_connected else "Modo local" }}</strong>
+                <p>
+                    {% if ai_connected %}
+                        La app esta usando una clave privada del servidor.
+                    {% else %}
+                        Todavia no hay una clave OPENAI_API_KEY configurada.
+                    {% endif %}
+                </p>
+            </article>
+
+            <article class="admin-card">
+                <span class="side-label">Mensajes</span>
+                <strong>{{ stats.total_messages }}</strong>
+                <p>{{ stats.total_user_messages }} de usuarios y {{ stats.total_ai_messages }} de JAIMAPHT.</p>
+            </article>
+
+            <article class="admin-card">
+                <span class="side-label">Respuestas</span>
+                <strong>{{ stats.local_responses }} locales</strong>
+                <p>{{ stats.real_ai_responses }} respuestas con IA real. Ultimo mensaje: {{ stats.last_message_at or "sin mensajes" }}.</p>
+            </article>
+        </section>
+
+        <section class="admin-panel">
+            <div>
+                <span class="side-label">Configuracion</span>
+                <h2>Personalidad de JAIMAPHT</h2>
+                <p>Cambia como se presenta la asistente sin editar el codigo.</p>
+            </div>
+
+            <form method="post" action="{{ url_for('admin_settings') }}" class="settings-form">
+                <label for="assistant_name">Nombre</label>
+                <input id="assistant_name" name="assistant_name" value="{{ settings.assistant_name }}">
+
+                <label for="mode">Modo actual</label>
+                <input id="mode" name="mode" value="{{ settings.mode }}">
+
+                <label for="personality">Personalidad</label>
+                <textarea id="personality" name="personality" rows="3">{{ settings.personality }}</textarea>
+
+                <button type="submit">Guardar cambios</button>
+            </form>
+        </section>
+
+        <section class="admin-panel">
+            <div>
+                <span class="side-label">Publicacion</span>
+                <h2>Estado para internet</h2>
+                <p>Esta lista muestra que falta antes de usar JAIMAPHT AI como pagina publica.</p>
+            </div>
+
+            <div class="publish-list">
+                <div class="publish-item {{ 'ready' if publish_ready.logo else 'pending' }}">
+                    <strong>Logo personalizado</strong>
+                    <span>{{ "Listo" if publish_ready.logo else "Pendiente" }}</span>
+                </div>
+                <div class="publish-item {{ 'ready' if publish_ready.admin_password else 'pending' }}">
+                    <strong>Clave de administradora</strong>
+                    <span>{{ "Listo" if publish_ready.admin_password else "Pendiente" }}</span>
+                </div>
+                <div class="publish-item {{ 'ready' if publish_ready.secret_key else 'pending' }}">
+                    <strong>Clave de sesiones</strong>
+                    <span>{{ "Listo" if publish_ready.secret_key else "Pendiente" }}</span>
+                </div>
+                <div class="publish-item {{ 'ready' if ai_status.ready else 'pending' }}">
+                    <strong>Clave de IA real</strong>
+                    <span>{{ ai_status.label }}</span>
+                </div>
+                <div class="publish-item {{ 'ready' if publish_ready.production_mode else 'pending' }}">
+                    <strong>Modo produccion</strong>
+                    <span>{{ "Listo" if publish_ready.production_mode else "Solo local" }}</span>
+                </div>
+            </div>
+
+            {% if not ai_status.ready and publish_ready.openai_key %}
+                <div class="alert">
+                    Estado de IA real: {{ ai_status.detail }}
+                </div>
+            {% endif %}
+        </section>
+
+        <section class="admin-panel">
+            <div>
+                <span class="side-label">Historial reciente</span>
+                <h2>Ultimos mensajes</h2>
+                <p>Se muestran los ultimos 10 mensajes guardados localmente.</p>
+            </div>
+
+            <div class="history-list">
+                {% if messages %}
+                    {% for message in messages|reverse %}
+                        <article class="history-item">
+                            <div>
+                                <strong>{{ "Usuario" if message.role == "usuario" else "JAIMAPHT" }}</strong>
+                                <span>{{ message.created_at }}</span>
+                            </div>
+                            <p>{{ message.text }}</p>
+                        </article>
+                    {% endfor %}
+                {% else %}
+                    <article class="history-item">
+                        <p>Todavia no hay mensajes guardados.</p>
+                    </article>
+                {% endif %}
+            </div>
+        </section>
+
+        <a href="{{ url_for('inicio') }}" class="back-link">Volver al chat publico</a>
+    </main>
+</body>
+
+</html>

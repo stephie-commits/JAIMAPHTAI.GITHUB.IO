@@ -1,0 +1,54 @@
+{
+  "clean-user": {
+    "name": "",
+    "topics": [
+      "conversacion general",
+      "organizacion"
+    ],
+    "snippets": [
+      "Me llamo Stephanie",
+      "hola",
+      "no se"
+    ],
+    "message_count": 3,
+    "last_seen": "2026-07-06 17:43:26"
+  },
+  "soft-user": {
+    "name": "",
+    "topics": [
+      "organizacion"
+    ],
+    "snippets": [
+      "no se"
+    ],
+    "message_count": 1,
+    "last_seen": "2026-07-06 17:44:34"
+  },
+  "8d56b584-1c20-4aa0-81c6-d15ddd26736e": {
+    "name": "a mí dime stephanie",
+    "topics": [
+      "explicaciones",
+      "programacion",
+      "organizacion"
+    ],
+    "snippets": [
+      "Explicame este tema paso a paso como si estuviera aprendiendo.",
+      "Ayudame a organizar mis ideas y crear un plan claro.",
+      "Ayudame con codigo y revisa que debo verificar si algo no funciona.",
+      "cómo hago un link para subirte?"
+    ],
+    "message_count": 4,
+    "last_seen": "2026-07-06 18:18:09"
+  },
+  "screen-user": {
+    "name": "",
+    "topics": [
+      "organizacion"
+    ],
+    "snippets": [
+      "ayudame con codigo"
+    ],
+    "message_count": 1,
+    "last_seen": "2026-07-06 17:46:39"
+  }
+}

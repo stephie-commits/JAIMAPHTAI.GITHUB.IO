@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#5eead4">
+    <title>Acceso privado - JAIMAPHT AI</title>
+
+    <link rel="icon" href="{{ url_for('static', filename='logo.jpg') }}" type="image/jpeg">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <main class="auth-page">
+        <section class="auth-card">
+            <div class="brand-mark auth-logo" aria-label="Logo de JAIMAPHT AI">
+                {% if custom_logo %}
+                    <img src="{{ custom_logo }}" alt="Logo de JAIMAPHT AI">
+                {% else %}
+                    <span>JA</span>
+                {% endif %}
+            </div>
+
+            <h1>Acceso privado</h1>
+            <p>Esta zona es solo para la administradora de JAIMAPHT AI.</p>
+
+            {% if error %}
+                <div class="alert">{{ error }}</div>
+            {% endif %}
+
+            <form method="post" class="auth-form">
+                <label for="password">Clave de administradora</label>
+                <input id="password" name="password" type="password" placeholder="Escribe tu clave" required>
+                <button type="submit">Entrar</button>
+            </form>
+
+            <a href="{{ url_for('inicio') }}" class="back-link">Volver al chat publico</a>
+        </section>
+    </main>
+</body>
+
+</html>
